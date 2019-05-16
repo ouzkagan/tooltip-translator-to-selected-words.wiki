@@ -1,0 +1,1 @@
+hello everyone this is my translate pop up extension. it's basicly pops up words you selected as translated version.
